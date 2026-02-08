@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
-import { Alert, Image, SafeAreaView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Alert, Image, SafeAreaView, StyleSheet, Text, View } from 'react-native';
 
 export default function MusicPlayerScreen() {
 
@@ -12,7 +12,7 @@ export default function MusicPlayerScreen() {
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
         
-        {/* Album Art Section */}
+        {/*Photo Section*/}
         <View style={styles.albumArtContainer}>
           <Image 
             source={require("../assets/images/album-art.jpg")}
@@ -20,7 +20,7 @@ export default function MusicPlayerScreen() {
           />
         </View>
 
-        {/* Song Info */}
+        {/* Song Information */}
         <View style={styles.songInfo}>
           <View>
             <Text style={styles.songTitle}>love nwantiti (ah ah ah)</Text>
@@ -29,7 +29,7 @@ export default function MusicPlayerScreen() {
           <Ionicons name="star-outline" size={28} color="white" />
         </View>
 
-        {/* Progress Bar (Mockup) */}
+        {/* Song seconds */}
         <View style={styles.progressBarBg}>
           <View style={styles.progressFill} />
         </View>
@@ -38,7 +38,7 @@ export default function MusicPlayerScreen() {
           <Text style={styles.timeText}>-2:24</Text>
         </View>
 
-        {/* Playback Controls */}
+        {/* Controls */}
         <View style={styles.controls}>
           <Ionicons name="play-back" size={40} color="white" />
           <Ionicons name="pause" size={60} color="white" />
@@ -46,21 +46,14 @@ export default function MusicPlayerScreen() {
         </View>
 
       </View>
-
-      {/* Requirement: Alert Button at the bottom */}
-      <View style={styles.bottomButtonContainer}>
-        <TouchableOpacity style={styles.alertButton} onPress={handleAlertPress}>
-          <Text style={styles.alertButtonText}>Alert</Text>
-        </TouchableOpacity>
-      </View>
-    </SafeAreaView>
+      </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#113537', // Matches the dark teal/blue in your screenshot
+    backgroundColor: '#113537', 
   },
   content: {
     flex: 1,
@@ -101,7 +94,7 @@ const styles = StyleSheet.create({
     height: 4,
     backgroundColor: 'white',
     borderRadius: 2,
-    width: '10%', // Progress mockup
+    width: '10%', 
   },
   timeContainer: {
     flexDirection: 'row',
@@ -123,7 +116,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   alertButton: {
-    backgroundColor: '#1DB954', // Spotify green for aesthetic
+    backgroundColor: '#1DB954', 
     paddingVertical: 12,
     paddingHorizontal: 40,
     borderRadius: 25,
