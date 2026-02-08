@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
-import { Alert, Image, SafeAreaView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Image, SafeAreaView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 export default function MusicPlayerScreen() {
 
@@ -46,14 +46,21 @@ export default function MusicPlayerScreen() {
         </View>
 
       </View>
-      </SafeAreaView>
+
+      {/* Alert message */}
+      <View style={styles.bottomButtonContainer}>
+        <TouchableOpacity style={styles.alertButton} onPress={handleAlertPress}>
+          <Text style={styles.alertButtonText}>Alert</Text>
+        </TouchableOpacity>
+      </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#113537', 
+    backgroundColor: '#113537',
   },
   content: {
     flex: 1,
